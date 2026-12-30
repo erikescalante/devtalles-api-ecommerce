@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "/rREdvij5B8=",
+  "dgSpecHash": "2DuWPmxid9c=",
   "success": true,
   "projectFilePath": "/home/erik/devtalles-cursos/BackendCSharp/ApiEcommerce/ApiEcommerce.csproj",
   "expectedPackageFiles": [
@@ -88,10 +88,7 @@
     "/home/erik/.nuget/packages/system.text.json/9.0.5/system.text.json.9.0.5.nupkg.sha512",
     "/home/erik/.nuget/packages/system.threading.channels/7.0.0/system.threading.channels.7.0.0.nupkg.sha512",
     "/home/erik/.nuget/packages/system.threading.tasks.extensions/4.5.4/system.threading.tasks.extensions.4.5.4.nupkg.sha512",
-    "/home/erik/.nuget/packages/system.windows.extensions/6.0.0/system.windows.extensions.6.0.0.nupkg.sha512",
-    "/home/erik/.nuget/packages/microsoft.netcore.app.ref/8.0.34/microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
-    "/home/erik/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.34/microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512",
-    "/home/erik/.nuget/packages/microsoft.netcore.app.host.linux-x64/8.0.34/microsoft.netcore.app.host.linux-x64.8.0.34.nupkg.sha512"
+    "/home/erik/.nuget/packages/system.windows.extensions/6.0.0/system.windows.extensions.6.0.0.nupkg.sha512"
   ],
   "logs": []
 }
