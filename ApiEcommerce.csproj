@@ -23,7 +23,6 @@
     <Folder Include="Controllers\" />
     <Folder Include="Mapping\" />
     <Folder Include="Models\DTOs\" />
-    <Folder Include="Repository\IRepository\" />
   </ItemGroup>
 
 </Project>
